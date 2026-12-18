@@ -1,4 +1,7 @@
-### ⚠️ This project is a work in progress.
+> [!NOTE]
+> lwk vibecoded this shit for a hackathon. the only thing i did was design the logo and the UI. but now i feel bad, so i'm abandoning this project for now. i may return to it when i eventually learn rust (which I do plan to!), and write it by hand. i'm deleting the code and archiving the repo for now.
+
+---
 
 <p align=center>
 <img src="static/logo.png" alt="Description" width="300">
